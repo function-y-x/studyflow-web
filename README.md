@@ -104,4 +104,3 @@ studyflow-web/
 
 - Vue 3、Vue Router、Pinia 和 Vite 官方文档用于 API 与工程配置核验。
 - 开发过程中使用 OpenAI Codex 辅助需求核对、代码初稿、调试检查与报告整理；所有功能均经过人工检查与构建验证。
-
